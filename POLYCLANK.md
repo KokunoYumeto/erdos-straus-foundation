@@ -58,8 +58,7 @@ or a linked peer workbench, with their current status visible. The complete
 private transcript and a public account of an idea have different scopes:
 recovering a history does not authorize dumping other people's private messages.
 
-The current implementation uses ordinary GitHub files and the existing Zenodo
-archive. Its descriptor and inventories can be copied and read without a central
+The current implementation uses ordinary GitHub files. Its descriptor and inventories can be copied and read without a central
 registrar. Networking, signatures, automatic peer discovery and synchronization
 are documented possibilities in the linked design; this repository does not
 currently run those services. No other workbench is labelled as having adopted

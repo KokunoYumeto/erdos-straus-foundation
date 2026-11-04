@@ -9,7 +9,7 @@ understand why they were tried, and continue them.
 
 Read the [current 124-page ES/Fable cumulative reader](research/incoming/es-fable-zeta-bridge-20260920/output/pdf/ES_FABLE_ZETA_CROSSWALK.pdf)
 with its [complete TeX, exact checks and audit](research/incoming/es-fable-zeta-bridge-20260920/README.md).
-The earlier [86-page expanded supplement](https://zenodo.org/records/22678971/files/07_Exact_Bounded_Transport_Expanded_72_Statements_2026-09-08.pdf)
+The earlier 86-page expanded supplement
 and its [complete TeX, proofs and checks](research/expanded-2026-09-08/exact_bounded_transport_72)
 remain preserved as a separate edition.
 The source files here are byte-for-byte copies of the published archive.

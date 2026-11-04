@@ -6,8 +6,8 @@ interdisciplinary: arithmetic obstructions suggested connections to geometry,
 coloured structures and modular mathematics. A resemblance motivates a calculation;
 the calculation must determine the actual map and its arithmetic return.
 
-These short accounts cover five routes in the published 72-statement supplement,
-[DOI 10.5281/zenodo.22678971](https://doi.org/10.5281/zenodo.22678971).
+These short accounts cover five routes in the 72-statement supplement
+([sources](research/expanded-2026-09-08/exact_bounded_transport_72)).
 They are a reading aid alongside the [full research map](WORKBENCH.md) and proofs.
 The route-specific heuristic explanations below are editorial reconstructions
 from those constructions, not quotations of an original thought process.

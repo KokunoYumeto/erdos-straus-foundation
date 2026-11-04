@@ -439,24 +439,14 @@ heuristic motivation, attempts, limited successes and unfinished work.
 | Edition | Read | Proof sources and checks |
 | --- | --- | --- |
 | Current GitHub cumulative ES/Fable reader (124 pages) | [PDF](research/incoming/es-fable-zeta-bridge-20260920/output/pdf/ES_FABLE_ZETA_CROSSWALK.pdf) | [TeX, exact checkers and audit](research/incoming/es-fable-zeta-bridge-20260920/README.md) |
-| Published 9 September 2026 expanded supplement: exact bounded transport (86 pages) | [PDF](https://zenodo.org/records/22678971/files/07_Exact_Bounded_Transport_Expanded_72_Statements_2026-09-08.pdf) | [TeX and exact checks](https://zenodo.org/records/22678971/files/08_Exact_Bounded_Transport_72_Source_and_Checks_2026-09-08.zip) |
-| Published 8 September 2026 supplement: bounded congruence transport (67 pages) | [PDF](https://zenodo.org/records/22666493/files/02_Exact_Bounded_Congruence_Transport_2026-09-08.pdf) | [TeX and exact checks](https://zenodo.org/records/22666493/files/03_Exact_Bounded_Transport_Source_and_Checks_2026-09-08.zip) |
-| Preserved 31 August 2026 cumulative archive (619 pages) | [PDF](https://zenodo.org/records/22666493/files/00_ERDOS_STRAUSS_Project_Reader.pdf) | [Source, verification and provenance](https://zenodo.org/records/22666493/files/01_ERDOS_STRAUSS_Source_Verification_and_Machine_Memory.zip) |
+| Expanded supplement of 9 September 2026: exact bounded transport (86 pages) | built from the TeX sources | [TeX sources and exact checks](research/expanded-2026-09-08/exact_bounded_transport_72) |
 | Earlier project reader (488 pages), preserved in this repository | [PDF](00_ERDOS_STRAUSS_Project_Reader.pdf) | [Source and build](01_ERDOS_STRAUSS_Reader_Source_and_Build.zip) · [Lean and verification](02_ERDOS_STRAUSS_Verification_and_Lean.zip) |
 
 The 488-page file at the repository root is an earlier edition, not the newest cumulative reader. These editions have different contents; they are preserved rather than silently overwritten.
 
-## GitHub and Zenodo
+## Expanded supplement
 
-GitHub is the working and discussion entrypoint. Zenodo supplies citable, immutable releases.
-
-- [Continuing project DOI: 10.5281/zenodo.20401937](https://doi.org/10.5281/zenodo.20401937)
-- [Expanded edition verified 9 September: 10.5281/zenodo.22678971](https://doi.org/10.5281/zenodo.22678971)
-- [Expanded reading guide](https://zenodo.org/records/22678971/files/09_Expanded_72_Statement_Workbench_README_2026-09-08.md)
-- [Expanded manifest](https://zenodo.org/records/22678971/files/10_Expanded_72_Statement_Workbench_MANIFEST_2026-09-08.csv) and [SHA-256 checksums](https://zenodo.org/records/22678971/files/11_Expanded_72_Statement_Workbench_SHA256SUMS_2026-09-08.txt)
-- [Previous published edition: 10.5281/zenodo.22666493](https://doi.org/10.5281/zenodo.22666493)
-
-The expanded edition adds fourteen proved statements to the previous 58-statement supplement. Its source/check archive contains 15 canonical proof modules within 85 files, preserving exact proof hashes, finite checker receipts, citations, and the PDF-specific visual QA. [Browse those complete sources here](research/expanded-2026-09-08/exact_bounded_transport_72). Cite the exact version DOI for the edition actually used.
+The expanded edition adds fourteen proved statements to the previous 58-statement supplement. Its source/check archive contains 15 canonical proof modules within 85 files, preserving exact proof hashes, finite checker receipts, citations, and the PDF-specific visual QA. [Browse those complete sources here](research/expanded-2026-09-08/exact_bounded_transport_72).
 
 ## Preserved earlier materials
 
@@ -482,7 +472,7 @@ Scheduled mirroring and publication are paused at the maintainer's request after
 the 9 September 2026 organization update. Reading, discussion, forks and independent
 contributions remain welcome. The published mathematics and historical files are
 preserved. The manually requested 12--20 September continuations are available
-on GitHub; they do not restart scheduled mirroring or replace the Zenodo edition.
+on GitHub; they do not restart scheduled mirroring or replace the expanded supplement.
 This branch adds navigation and source-addressable records for the results bench,
 the recovered bridge programmes, and the seven-turn structural continuation.
 

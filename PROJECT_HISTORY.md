@@ -10,35 +10,35 @@ The links below are retained as the post supplies them. A record DOI, a concept 
 
 ## 1. A shared computation prompts a new investigation
 
-The original [deep-tail investigation](https://www.reddit.com/r/LLMmathematics/comments/1sysemj/how_gpt55_and_gemini_31_pro_mapped_the_deep_tail/) by u/Far-Lifeguard519 prompted the owner's analytical follow-up at [19897796](https://zenodo.org/records/19897796). The project history already calls its starting mathematical structure known. The contributor is credited for the causal input rather than assigned priority over the known mathematics.
+The original [deep-tail investigation](https://www.reddit.com/r/LLMmathematics/comments/1sysemj/how_gpt55_and_gemini_31_pro_mapped_the_deep_tail/) by u/Far-Lifeguard519 prompted the owner's analytical follow-up at Zenodo record 19897796. The project history already calls its starting mathematical structure known. The contributor is credited for the causal input rather than assigned priority over the known mathematics.
 
 The owner's reply then asks whether the occurrences of 24 and 6 suggest a Niemeier-root construction or some other useful structure. This is direct evidence for the hypothesis-forming contribution; the agent-generated calculations came afterward.
 
 ## 2. Root systems, star diagrams and the Leech direction
 
-The post links [19901113](https://doi.org/10.5281/zenodo.19901113) as the pre-Niemeier comparison with A5^4 D4, [19908760](https://zenodo.org/records/19908760) as a support-sensitive refinement, and [19918225](https://zenodo.org/records/19918225) as further Niemeier/Leech work. It also identifies [19950028](https://zenodo.org/records/19950028), [19996973](https://zenodo.org/records/19996973), and [19998052](https://zenodo.org/records/19998052) in the star/support sequence.
+The post links Zenodo record 19901113 as the pre-Niemeier comparison with A5^4 D4, Zenodo record 19908760 as a support-sensitive refinement, and Zenodo record 19918225 as further Niemeier/Leech work. It also identifies Zenodo record 19950028, Zenodo record 19996973, and Zenodo record 19998052 in the star/support sequence.
 
 The owner supplied a snowflake/star drawing and directed exploration of these connections. Their present explanation is that Leech-lattice mathematics is richly developed, so an explicit map might make some of that knowledge reusable. Record this as the purpose of the route. An absence of equality between two objects is not a proof that all informative maps between them fail. A failed proposed map must retain its exact domain, property and failure; it does not reject every connection between the fields.
 
 ## 3. Busy Beaver and the observed 107 coincidence
 
-The history identifies a video about Kolmogorov complexity as the occasion for noticing 107 in a four-state Busy Beaver context while working on the residual-107 arithmetic. It links [19963273](https://zenodo.org/records/19963273) and [19968718](https://zenodo.org/records/19968718).
+The history identifies a video about Kolmogorov complexity as the occasion for noticing 107 in a four-state Busy Beaver context while working on the residual-107 arithmetic. It links Zenodo record 19963273 and Zenodo record 19968718.
 
 **Hypothesis provenance:** KokunoYumeto/u/lepthymo proposed investigating the numerical coincidence. **Mathematical status:** this page establishes that the direction was tried; it does not establish a complexity-theoretic reduction. A future comparison must preserve the distinction between a machine's running time, its output, tape usage, a fixed arithmetic input and an extremum. A shared number can motivate a calculation without already being its conclusion.
 
 ## 4. Support-sensitive algebra, supersignum and tessarines
 
-The external [supersignum idea](https://www.reddit.com/r/wildwestllmmath/comments/1rx677d/supersignum_unit/) by u/TextBackground496 first led to a separate AI-assisted exposition, [19099929](https://zenodo.org/records/19099929), before being used in ES. The history connects it to [20020205](https://zenodo.org/records/20020205), the cyclic completion [20019566](https://zenodo.org/records/20019566), the blade analysis [20030128](https://zenodo.org/records/20030128), and [20032167](https://zenodo.org/records/20032167).
+The external [supersignum idea](https://www.reddit.com/r/wildwestllmmath/comments/1rx677d/supersignum_unit/) by u/TextBackground496 first led to a separate AI-assisted exposition, Zenodo record 19099929, before being used in ES. The history connects it to Zenodo record 20020205, the cyclic completion Zenodo record 20019566, the blade analysis Zenodo record 20030128, and Zenodo record 20032167.
 
 The historical post explicitly identifies a tessarine/split-complex antecedent. Credit the new source suggestion and the later application without portraying established algebra as newly invented. The owner's joint work with AI developed definitions and calculations; the status of each belongs with its proof, not with the originality of the initial vocabulary.
 
 ## 5. Geometry, circle inversion and further spectral comparisons
 
-The history additionally links [20033710](https://zenodo.org/records/20033710), [20044464](https://zenodo.org/records/20044464), [20059126](https://zenodo.org/records/20059126), [20077576](https://zenodo.org/records/20077576), and [20207307](https://zenodo.org/records/20207307). Some of these appeared alongside speculative physics analogies; the present record does not promote those analogies into physical identifications.
+The history additionally links Zenodo record 20033710, Zenodo record 20044464, Zenodo record 20059126, Zenodo record 20077576, and Zenodo record 20207307. Some of these appeared alongside speculative physics analogies; the present record does not promote those analogies into physical identifications.
 
-u/UmbrellaCorp_HR's [circle/field theorems](https://www.reddit.com/r/LLMmathematics/comments/1va0hr5/three_theorems_for_constructing_inversive_circle/) have an explicit adoption reply naming three source sections. u/CivQ17's [quadratic/root suggestion](https://www.reddit.com/r/LLMmathematics/comments/1szs5wf/comment/olmxr22/) has its own thread and later credited figures. The history links [20208684](https://zenodo.org/records/20208684) and [20250519](https://doi.org/10.5281/zenodo.20250519) in this phase; the comment supplies additional related identifiers recorded in CONTRIBUTIONS.md.
+u/UmbrellaCorp_HR's [circle/field theorems](https://www.reddit.com/r/LLMmathematics/comments/1va0hr5/three_theorems_for_constructing_inversive_circle/) have an explicit adoption reply naming three source sections. u/CivQ17's [quadratic/root suggestion](https://www.reddit.com/r/LLMmathematics/comments/1szs5wf/comment/olmxr22/) has its own thread and later credited figures. The history links Zenodo record 20208684 and Zenodo record 20250519 in this phase; the comment supplies additional related identifiers recorded in CONTRIBUTIONS.md.
 
-The [5 August archive](https://zenodo.org/records/21805460) describes retained finite constructions and explicitly superseded global claims. Carry the corrections forward. Do not confuse removal of an overclaim with erasure of every calculation or its contributors.
+The 5 August archive (Zenodo record 21805460) describes retained finite constructions and explicitly superseded global claims. Carry the corrections forward. Do not confuse removal of an overclaim with erasure of every calculation or its contributors.
 
 ## 6. Imported marked-factor/Fable-coordinate input
 

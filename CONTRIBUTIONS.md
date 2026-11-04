@@ -14,7 +14,7 @@ No contribution percentages or importance rankings are assigned. Acknowledgement
 
 The originally public [deep-tail post](https://www.reddit.com/r/LLMmathematics/comments/1sysemj/how_gpt55_and_gemini_31_pro_mapped_the_deep_tail/) describes AI-assisted segmented-sieve and divisor-certificate investigations. The owner's [project-history post](https://www.reddit.com/r/LLMmathematics/comments/1szs5wf/comment/olmxr22/) explicitly identifies that post as the source that prompted this project and says it was subsequently deleted. The indexed page remains retrievable through the research tool, which does not establish its present visibility in every Reddit interface.
 
-**Contribution:** making that investigation and its arithmetic questions available, thereby prompting the subsequent analytical and structural programme. The owner's original reply links the first writeup, [Zenodo 19897796](https://zenodo.org/records/19897796), and the proposed lattice investigation. This is a causal attribution, not an award of priority over known congruence reductions or a proof of the conjecture.
+**Contribution:** making that investigation and its arithmetic questions available, thereby prompting the subsequent analytical and structural programme. The owner's original reply links the first writeup, Zenodo record 19897796, and the proposed lattice investigation. This is a causal attribution, not an award of priority over known congruence reductions or a proof of the conjecture.
 
 The retrieved original says GPT-5.5 and Gemini 3.1 Pro were used. The owner's present recollection is less certain about the precise division between models; no detailed run attribution is invented. The later user recollection includes a modulo-24 lead, while the inspected original emphasizes residuals, divisor certificates and a Jacobi-symbol heuristic. Those descriptions are retained separately. They are not silently turned into a claim about the Mathieu group M24.
 
@@ -22,7 +22,7 @@ The retrieved original says GPT-5.5 and Gemini 3.1 Pro were used. The owner's pr
 
 ## u/TextBackground496: a supersignum proposal later reused in ES
 
-The [Supersignum unit post](https://www.reddit.com/r/wildwestllmmath/comments/1rx677d/supersignum_unit/) proposed a combined circular/hyperbolic formalism. The owner's reply links an AI-assisted exposition at [Zenodo 19099929](https://zenodo.org/records/19099929). The later ES history explicitly credits the original handle when introducing the supersignum/tessarine line.
+The [Supersignum unit post](https://www.reddit.com/r/wildwestllmmath/comments/1rx677d/supersignum_unit/) proposed a combined circular/hyperbolic formalism. The owner's reply links an AI-assisted exposition at Zenodo record 19099929. The later ES history explicitly credits the original handle when introducing the supersignum/tessarine line.
 
 **Contribution:** the initiating algebraic idea in a separate discussion, before its use in this programme. The owner reports subsequently developing it with AI into a more precise treatment and then reusing that treatment in ES. The proposal, its mathematical reformulation, and its downstream use are separate contributions. Neither the initial post nor this register establishes priority for tessarines or certifies every claim in the initial formulation.
 
@@ -38,9 +38,9 @@ The [original comment](https://www.reddit.com/r/LLMmathematics/comments/1szs5wf/
 
 and asks the researcher to examine its roots. Subsequent replies connect the discussion to further source leads; the wider thread also contains image contributions and descriptions of phase/cycle patterns. Images were not successfully inspected in this pass, so no theorem is reconstructed from an unread diagram.
 
-**Contribution 1:** the discriminant-five identity/root suggestion and the questions it prompted. **Contribution 2:** supplied visual material. The [5 August edition, version 2026.08.05.16](https://zenodo.org/records/21805460), explicitly reports restoring seven credited CivQ17 figures. **Contribution 3, incompletely mapped:** further suggestions in the discussion that the owner reports were used during synthesis.
+**Contribution 1:** the discriminant-five identity/root suggestion and the questions it prompted. **Contribution 2:** supplied visual material. The 5 August edition, version 2026.08.05.16 (Zenodo record 21805460), explicitly reports restoring seven credited CivQ17 figures. **Contribution 3, incompletely mapped:** further suggestions in the discussion that the owner reports were used during synthesis.
 
-The original replies point to [20208683](https://doi.org/10.5281/zenodo.20208683) and [20217969](https://doi.org/10.5281/zenodo.20217969); the main history also names [20208684](https://zenodo.org/records/20208684) and [20250519](https://doi.org/10.5281/zenodo.20250519). These are reading leads as linked, not a silently reconciled version chain.
+The original replies point to Zenodo record 20208683 and Zenodo record 20217969; the main history also names Zenodo record 20208684 and Zenodo record 20250519. These are reading leads as linked, not a silently reconciled version chain.
 
 **Remaining work:** match each figure and suggestion to its actual use, a superseding calculation, or an uncompleted idea. The owner does not claim that every idea was fully integrated. Credit must not depend on the compiler understanding or validating all of it already.
 
@@ -86,7 +86,7 @@ There is already a public reconstruction in the [focused mod-107 workbench](http
 
 ## u/JGPTech: an upstream marked-factor/pipeline source
 
-The [pipeline discussion](https://www.reddit.com/r/mathematics/comments/1v5sbya/claude_used_my_pipeline_to_find_a_counterexample/) is explicitly cited in the [5 August archive](https://zenodo.org/records/21805460). It belongs in the imported-source history for marked-factor/Fable-coordinate comparisons.
+The [pipeline discussion](https://www.reddit.com/r/mathematics/comments/1v5sbya/claude_used_my_pipeline_to_find_a_counterexample/) is explicitly cited in the 5 August archive (Zenodo record 21805460). It belongs in the imported-source history for marked-factor/Fable-coordinate comparisons.
 
 **Scope of attribution:** a cited upstream source, not automatically a direct ES participant. Its headline about the external Jacobian discovery remains the source author's claim; this provenance pass does not establish the causal history of that external result. The source author's contribution, the independently cited mathematical constructions, and later ES transformations must remain separate.
 

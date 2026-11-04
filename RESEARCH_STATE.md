@@ -142,8 +142,8 @@ statement is source existence: every prescribed hard prime must supply a
 nonempty applicable \(\mathcal T_3\), or a cross-shell pair with zero cyclic
 boundary class, or another proved original-channel return.
 
-The indexed edition is the 86-page supplement, version
-[10.5281/zenodo.22678971](https://doi.org/10.5281/zenodo.22678971):
+The indexed edition is the 86-page supplement
+([sources](research/expanded-2026-09-08/exact_bounded_transport_72)):
 85 source/check files, 15 canonical TeX modules and 72 named statements.
 These counts describe coverage, not novelty, significance or a truth score.
 The earlier 488-page and 619-page archives remain separate source editions.
