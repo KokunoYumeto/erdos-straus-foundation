@@ -1,4 +1,4 @@
-"""Exact finite checks for PolyClank integration results. SPDX-License-Identifier: MIT.
+"""Exact finite checks for PolyClank integration results. SPDX-License-Identifier: CC0-1.0.
 Standard library only. No network, subprocesses, or external source execution.
 The default action prints JSON; it does not write files.
 """

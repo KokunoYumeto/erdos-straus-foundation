@@ -614,7 +614,7 @@
     "discovery": "Independent peer lists; manual issue or pull request proposing a link with its actual relation and source version.",
     "corrections": "Identify the affected statement and version, preserve the old address, link evidence and notify known downstream users without rewriting their work.",
     "credit": "Descriptive contribution history under the requested name, pseudonym or collective attribution; no rankings or implied endorsement.",
-    "licence_defaults": "CC0 for new text and metadata where the contributor chooses it and holds rights; MIT for new standalone tools. Existing and alternative per-artifact licences remain in force."
+    "licence_defaults": "CC0 1.0 for the project's own text, metadata and software (LICENSING.md); contributors choose the licence of their own contributions, with CC0 as the default offer; the licences of other people's work remain in force."
   },
   "operation": {
     "maintenance": "paused-at-owner-request-after-2026-09-09-update",

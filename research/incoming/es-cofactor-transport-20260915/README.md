@@ -40,4 +40,4 @@ Fixed-seed CRT and TypeII coordinates are inherited from the original bounded-di
 
 The specific count/return calculations are developed here; historical priority has not been established. No new Lean build, analytic theta-norm comparison, global ES proof, or presumption that the remaining cross-seed conditions are inconsistent is made. Private source transcripts are not republished.
 
-New text/metadata are CC0 1.0 to the extent the contributor has rights to dedicate them; the new software is MIT under SOFTWARE_LICENSE.txt. Cited sources retain their original licences.
+New text/metadata are CC0 1.0 to the extent the contributor has rights to dedicate them; the new software is CC0 1.0 under SOFTWARE_LICENSE.txt. Cited sources retain their original licences.

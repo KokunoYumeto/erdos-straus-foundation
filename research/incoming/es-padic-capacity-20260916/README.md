@@ -32,4 +32,4 @@ At publication replay, the main normal and optimized runs each passed58319 expli
 
 The underlying cyclic parametrization, lattice reduction, and logarithmic theorem remain attributed. The contribution specializes constants, derives the capacity implication, and proves its relative original-word transport. No historical-priority determination, independent mathematical review, Lean build, new ES prime coverage, RH claim, or fast factorization theorem is asserted. Existing main files, other research branches, and published sources are untouched.
 
-New contribution text follows this repository's new-text CC0 default, to the extent of the contributors' rights; standalone software is offered under MIT in LICENSE.md. Cited primary sources and earlier publications retain their own licences.
+New contribution text follows this repository's new-text CC0 default, to the extent of the contributors' rights; standalone software is dedicated under CC0 1.0 in LICENSE.md. Cited primary sources and earlier publications retain their own licences.

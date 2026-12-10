@@ -62,4 +62,4 @@ The separate screen through `p<=50000` inspected 7,508,973 shells, 658,782,438 o
 - Arithmetic moments computed here versus analytic theta integrals in the source programme.
 - A fixed finite count certificate versus uniform positive occupancy for all primes.
 
-No earlier source, publication, branch, workflow or dependency pin needs modification. Source-module licensing remains unchanged; new text/metadata use CC0 and the new standalone software uses MIT (see LICENSE.md). The byline is the collective `The Clankers`, with attribution to the existing bounded-divisor programme and the source SplitZero contributions in the proof.
+No earlier source, publication, branch, workflow or dependency pin needs modification. Source-module licensing remains unchanged; new text, metadata and the new standalone software use CC0 (see LICENSE.md). The byline is the collective `The Clankers`, with attribution to the existing bounded-divisor programme and the source SplitZero contributions in the proof.

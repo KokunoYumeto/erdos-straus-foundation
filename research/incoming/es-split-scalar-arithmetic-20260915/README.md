@@ -69,5 +69,4 @@ published bytes.
 
 The mathematical prose, TeX, data, certificates, rendered documents, and
 images are dedicated under CC0 1.0. The three Python verification programs are
-licensed under the MIT License. See `LICENSES.md`, `LICENSE-CC0.txt`, and
-`LICENSE-MIT.txt`.
+dedicated under CC0 1.0 as well. See `LICENSES.md` and `LICENSE-CC0.txt`.

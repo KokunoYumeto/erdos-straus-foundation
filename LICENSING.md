@@ -1,33 +1,37 @@
 # Licences and reuse
 
-This workbench contains material from different editions and contributors.
-There is no blanket relicensing of its contents.
+This workbench holds material by several contributors. Each part keeps the terms
+of whoever holds its rights.
 
-## Existing material
+## Our work
 
-The complete expanded supplement retains its
-[CC BY 4.0 licence](research/expanded-2026-09-08/exact_bounded_transport_72/LICENSE.md).
-Earlier archives, third-party sources, imported tools and formal libraries retain
-their own notices. A new contribution cannot waive somebody else's rights.
-Private transcripts are not licensed for public redistribution merely because
-the project uses them to recover its history.
+The text, proofs, metadata, data, certificates and software of The Clankers,
+this project's collective byline (produced by AI at the user's direction, with
+the user's own research contributions), are dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode). Where they were produced by AI they have, in our understanding,
+no human author and are not protected by copyright; where any right exists
+nonetheless, it is dedicated under CC0 1.0. This covers every edition, package
+and release of this workbench, including artifacts whose own notice named
+CC BY 4.0 or MIT for this work, such as the expanded supplement and the
+standalone tools.
+
+## Other people's work
+
+Contributions by others keep their own terms and credit: JT's, those of the
+Reddit users and colleagues credited in the [README](README.md), third-party
+sources, imported tools and formal libraries. Material that others contributed
+to the cumulative archive keeps that archive's
+[CC BY 4.0 licence](https://creativecommons.org/licenses/by/4.0/legalcode) and
+its attribution (see the
+[expanded supplement's licence](research/expanded-2026-09-08/exact_bounded_transport_72/LICENSE.md)).
+A new contribution cannot waive somebody else's rights. Private transcripts are
+not licensed for public redistribution merely because the project uses them to
+recover its history.
 
 ## New contributions
 
-The default offer for new original research text and metadata is
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/legalcode),
-to the extent the contributor holds the relevant rights and chooses that
-dedication. This applies to the newly authored RESEARCH_STATE.md and this
-LICENSING.md, not retrospectively to the imported corpus. AI assistance does
-not automatically relicense human or third-party expression.
-
-The default for new standalone software is
-[MIT](https://opensource.org/license/mit), with its notice attached to the
-particular tool. Existing code and dependencies keep their licences.
-The new [orientation checker](tools/verify_orientation.py) carries its
-[own MIT notice](tools/VERIFY_ORIENTATION_LICENSE.txt).
-
-Contributors may choose another explicit licence. A peer's CC BY, CC BY-SA or
+Contributors choose the licence of their own contributions; the default offer is
+CC0 1.0 for text, metadata and software. A peer's CC BY, CC BY-SA or
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 work can be linked with that choice recorded; linking it does not convert it
 to CC0 or grant incompatible reuse rights. When copying or adapting such work,

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# SPDX-License-Identifier: MIT
-# Copyright (c) 2026 The Clankers
+# SPDX-License-Identifier: CC0-1.0
+# The Clankers (2026): produced by AI, dedicated to the public domain under CC0 1.0
 """Check the peer entrypoint and optionally replay recovered quotation locators.
 
 This does not prove theorems or execute another workbench's code. Python standard

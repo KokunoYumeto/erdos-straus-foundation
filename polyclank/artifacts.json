@@ -33,7 +33,7 @@
       "path": "research/expanded-2026-09-08/exact_bounded_transport_72/FILE_MANIFEST.json",
       "archive_member": "exact_bounded_transport_72/FILE_MANIFEST.json",
       "bytes": 17588,
-      "sha256": "cefe9653244abffa1c0993c55a26fcc1d9c459ff9a5ffe46b7ef41644058dcf2",
+      "sha256": "3421cf1197524649eaf5b77024f802ad8cdf8f1110c6392f4733c9af47acd406",
       "canonical_proof_module": false
     },
     {
@@ -41,7 +41,7 @@
       "path": "research/expanded-2026-09-08/exact_bounded_transport_72/LICENSE.md",
       "archive_member": "exact_bounded_transport_72/LICENSE.md",
       "bytes": 354,
-      "sha256": "c67c7167a1a168e8c51bf6288008f8c40ffa536d279f5450bb1b6e2189cb68b5",
+      "sha256": "f3c56a6bcdb891e7af23ecddbc1df243a0e96e82c4ae7fc2b270ce58293191ca",
       "canonical_proof_module": false
     },
     {

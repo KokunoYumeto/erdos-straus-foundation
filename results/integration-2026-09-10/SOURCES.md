@@ -83,4 +83,4 @@ This pass indexed 2,476 selected file occurrences across Chatnotes.zip, both sup
 
 ## Rights and publication
 
-New editorial exposition is offered under CC0-1.0 to the extent the contributing project holds applicable rights. The new checker is MIT. Imported material retains its own rights and attribution. Source filenames, digests and authored mathematical summaries here are not permission to publish raw chat exports, private identities or third-party manuscript bodies.
+New editorial exposition is offered under CC0-1.0 to the extent the contributing project holds applicable rights. The new checker is CC0-1.0 as well. Imported material retains its own rights and attribution. Source filenames, digests and authored mathematical summaries here are not permission to publish raw chat exports, private identities or third-party manuscript bodies.
