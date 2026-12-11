@@ -33,14 +33,14 @@
       "path": "research/expanded-2026-09-08/exact_bounded_transport_72/FILE_MANIFEST.json",
       "archive_member": "exact_bounded_transport_72/FILE_MANIFEST.json",
       "bytes": 17588,
-      "sha256": "3421cf1197524649eaf5b77024f802ad8cdf8f1110c6392f4733c9af47acd406",
+      "sha256": "ab1bf9c618de13bc33268592d1d27fc45e8c27eac2510ebda274ff50135be1e5",
       "canonical_proof_module": false
     },
     {
       "id": "es72:artifact:LICENSE.md",
       "path": "research/expanded-2026-09-08/exact_bounded_transport_72/LICENSE.md",
       "archive_member": "exact_bounded_transport_72/LICENSE.md",
-      "bytes": 354,
+      "bytes": 822,
       "sha256": "f3c56a6bcdb891e7af23ecddbc1df243a0e96e82c4ae7fc2b270ce58293191ca",
       "canonical_proof_module": false
     },
